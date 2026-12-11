@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="utf-8">
+    <title>Pignetto Z4_html</title>
+    <!-- Matias Pignetto 10.12.2026 -->
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+        }
+        h1 {
+            font-size: 18pt;
+        }
+        table {
+            border: 2px solid black;
+            width: 95%;
+            margin-bottom: 15px;
+        }
+        td {
+            padding: 8px;
+        }
+        .tytul {
+            font-weight: bold;
+            text-decoration: underline;
+        }
+        textarea {
+            font-family: "Courier New", monospace;
+            font-size: 10pt;
+        }
+    </style>
+</head>
+<body>
+<h1>Sposoby podłączania CSS do kodu strony WWW</h1>
+
+<table>
+<tr><td>
+<p class="tytul">1) Zewnętrzny arkusz stylów.</p>
+<textarea rows="4" cols="70" readonly>&lt;head&gt;
+        &lt;link rel="Stylesheet" type="text/css" href="style.css" /&gt;
+&lt;/head&gt;</textarea>
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+<p class="tytul">2) Styl lokalny, inaczej: (styl wpisany, liniowy, linijkowy, w linii) czyli dopisanie arkusza do wybranego bloku treści strony.</p>
+<textarea rows="2" cols="70" readonly>&lt;selektor style="cecha1: wartość1; cecha2: wartość2..."&gt;...&lt;/selektor&gt;</textarea>
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+<p class="tytul">3) Wewnętrzny arkusz stylów.</p>
+<textarea rows="7" cols="70" readonly>&lt;head&gt;
+&lt;style type="text/css"&gt;
+selektor1 { cecha: wartość; cecha2: wartość2... }
+selektor2 { cecha: wartość; cecha2: wartość2... }
+&lt;/style&gt;
+&lt;/head&gt;</textarea>
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+<p class="tytul">4) Alternatywny arkusz stylów.</p>
+<textarea rows="6" cols="90" style="font-size: 8pt;" readonly>&lt;head&gt;
+  &lt;link rel="Stylesheet" type="text/css" href="style.css" title="Nazwa domyślna" /&gt;
+  &lt;link rel="Alternate stylesheet" type="text/css" href="style1.css" title="Nazwa 1" /&gt;
+  &lt;link rel="Alternate stylesheet" type="text/css" href="style2.css" title="Nazwa 2" /&gt;
+&lt;/head&gt;</textarea>
+</td></tr>
+</table>
+
+<table>
+<tr><td>
+<p class="tytul">5) Import arkusza stylów.</p>
+<textarea rows="4" cols="70" readonly>&lt;style type="text/css"&gt;
+        @import url(adres zewnętrznego arkusza stylów);
+&lt;/style&gt;</textarea>
+</td></tr>
+</table>
+</body>
+</html>
+<!-- Pignetto Z4_html -->

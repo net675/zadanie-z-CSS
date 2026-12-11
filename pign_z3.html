@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="utf-8">
+    <title>Pignetto Z3_html</title>
+    <!-- Matias Pignetto 10.12.2026 -->
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12pt;
+        }
+        h1 {
+            font-size: 18pt;
+        }
+        h2 {
+            font-size: 14pt;
+        }
+        table {
+            border-collapse: collapse;
+            width: 90%;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 6px;
+            vertical-align: top;
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+<h1>Cechy modyfikowania formatowania w HTML oraz CSS</h1>
+
+<table>
+    <tr>
+        <th colspan="2">Cechy modyfikowania formatowania w:</th>
+    </tr>
+    <tr>
+        <th>w HTML</th>
+        <th>w CSS</th>
+    </tr>
+    <tr>
+        <td>modyfikacja wyglądu elementów strony jest bardzo żmudna (atrybuty i znaczniki, które
+            za to odpowiadają, są porozrzucane w różnych miejscach kodu, mieszając się ze
+            strukturą dokumentu).</td>
+        <td>rozdzielenie struktury i prezentacji dokumentów, czyli: wszystkie polecenia dotyczące
+            formatowania można umieścić w jednym miejscu (tzw. arkuszu) i powiązać je z konkretnymi
+            elementami, wstawionymi za pomocą czystego (X)HTML. Taki sposób sprawia, że modyfikacja
+            wyglądu stron może przebiegać dużo sprawniej.</td>
+    </tr>
+</table>
+
+<h2>Nowe możliwości CSS w porównaniu z HTML</h2>
+<ol>
+    <li>Przestarzałe atrybuty i znaczniki, znajdujące się bezpośrednio w składni HTML, które dotyczą
+        formatowania (elementy zdeprecjonowane), będą stopniowo wycofywane przez producentów przeglądarek
+        internetowych, na rzecz rekomendowanych analogicznych deklaracji CSS.</li>
+    <li>Dokumenty pisane z wykorzystaniem arkuszy stylów są zwykle bardziej przejrzyste i krótsze.</li>
+    <li>Style pozwalają w łatwy sposób zarządzać całą serią dokumentów, poprzez stosowanie zewnętrznych
+        arkuszy stylów.</li>
+    <li>Dzięki możliwości stosowania klas selektorów znacznie oszczędzamy sobie pisania. W jednym miejscu
+        określamy wszystkie atrybuty formatowania odnoszące się do wielu elementów, które mają wyglądać
+        tak samo. Bezpośrednio przy elemencie wystarczy podać tylko nazwę klasy. Zmian dokonujemy tylko
+        w jednym miejscu, a wpływają one na wiele elementów jednocześnie.</li>
+    <li>Możliwość stosowania różnorodnych jednostek oraz sposobów definiowania kolorów.</li>
+    <li>Różne wartości pogrubienia czcionki (9 rodzajów).</li>
+    <li>Dodatkowe możliwości formatowania tekstu.</li>
+    <li>Efektowne filtry graficzne.</li>
+    <li>Dodatkowe możliwości określenia wyglądu dokumentów podczas ich drukowania.</li>
+</ol>
+
+<h2>Wady CSS</h2>
+<ol>
+    <li>złożona specyfikacja (składnia) nietolerująca żadnych błędów składniowych,</li>
+    <li>brak sygnalizacji błędów podczas wykonywania styli CSS oraz podczas ich realizacji,</li>
+    <li>błędne obsługiwanie CSS przez różne przeglądarki.</li>
+</ol>
+</body>
+</html>
+<!-- Pignetto Z3_html -->

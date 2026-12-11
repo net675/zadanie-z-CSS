@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="utf-8">
+    <title>Pignetto Z7_html</title>
+    <!-- Matias Pignetto 10.12.2026 -->
+    <style>
+        li::marker {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .odp {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .ramka {
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+        .ramka td {
+            padding: 10px;
+            font-family: "Courier New", monospace;
+            font-size: 10pt;
+        }
+    </style>
+</head>
+<body>
+<p><b>Temat: Opis styl lokalny, liniowy, linijkowy.</b></p>
+<ol>
+    <li>
+        <h1>Na co pozwala styl lokalny, który element będzie formatowany z użyciem stylu lokalnego?</h1>
+        <div class="odp">
+            Styl lokalny pozwala na nadanie formatowania konkretnemu, pojedynczemu elementowi strony.
+            Jest wstawiany w tej samej linii, w której znajduje się element formatowany.
+            O tym, który to będzie element, decyduje słowo kluczowe "selektor".
+            Styl wpisany jest wprowadzony w wybranym znaczniku i nie ma wpływu na pozostałe znaczniki.
+        </div>
+    </li>
+    <li>
+        <h1>Składnia teoretyczna.</h1>
+        <div class="odp">
+            <table class="ramka">
+                <tr><td>&lt;selektor&nbsp;style="cecha1:&nbsp;wartość1;&nbsp;cecha2:&nbsp;wartość2..."&gt;...&lt;/selektor&gt;</td></tr>
+            </table>
+            <p>lub inaczej</p>
+            <table class="ramka">
+                <tr><td>&lt;selektor&nbsp;style="nasze&nbsp;style"&gt;treść&nbsp;bloku&lt;/selektor&gt;</td></tr>
+            </table>
+            <p>Przykład:</p>
+            <table class="ramka">
+                <tr><td>&lt;p&nbsp;style="color:&nbsp;red"&gt;To&nbsp;jest&nbsp;kolor&nbsp;tekstu&nbsp;na&nbsp;czerwono&lt;/p&gt;</td></tr>
+            </table>
+        </div>
+    </li>
+    <li>
+        <h1>Co może być selektorem?</h1>
+        <div class="odp">
+            Selektorem może być praktycznie dowolny znacznik, np. p (akapit), h1 (nagłówek), td (komórka tabeli) i inne.
+            To właśnie elementom znajdującym się pomiędzy tymi znacznikami nadajemy atrybuty formatowania.
+        </div>
+    </li>
+    <li>
+        <h1>Co wpisujemy jako "cechę"? Jakie jest znaczenie średników?</h1>
+        <div class="odp">
+            Jako "cecha", czyli inaczej własność bądź właściwość (ang. "property"), należy wpisać, o jakie konkretnie
+            atrybuty formatowania nam chodzi (np. kolor tekstu - color).
+            Jednemu selektorowi możemy nadać kilka atrybutów (cech). Są one wtedy rozdzielone średnikami.
+        </div>
+    </li>
+    <li>
+        <h1>Co wpisujemy jako "wartość" (w deklaracji stylu)?</h1>
+        <div class="odp">
+            Jako "wartość" wpisujemy dokładną wartość atrybutu (np. dla koloru tekstu będzie to: red, blue czy też #31F4A5 itd.).
+            Wartość zależy ściśle od cechy, po której stoi w deklaracji.
+        </div>
+    </li>
+</ol>
+</body>
+</html>
+<!-- Pignetto Z7_html -->

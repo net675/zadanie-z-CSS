@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="utf-8">
+    <title>Pignetto Z10_html</title>
+    <!-- Matias Pignetto 10.12.2026 -->
+    <style>
+        li::marker {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .odp {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .wciecie {
+            margin-left: 40px;
+        }
+    </style>
+</head>
+<body>
+<p><b>Temat: Budowa selektora.</b></p>
+<ol>
+    <li>
+        <h1>Wymień oraz opisz dwie części selektora.</h1>
+        <div class="odp">
+            Ogólna budowa reguły: <b>selektor {cecha: wartość; cecha: wartość; …..;}</b><br>
+            Każda reguła odnosi się do konkretnego elementu (znacznika) i składa się z dwóch części:
+            <div class="wciecie">
+                <b>a) selektora</b> - określa, do jakich elementów ma zostać przypisane formatowanie, np. p, h1,<br>
+                <b>b) deklaracji</b> - jest umieszczona w nawiasie klamrowym {...} i podaje to formatowanie.
+            </div>
+        </div>
+    </li>
+    <li>
+        <h1>Znaczenie nawiasów klamrowych {...}.</h1>
+        <div class="odp">
+            W nawiasach klamrowych <b>{...}</b> umieszczona jest <b>deklaracja</b>, która podaje formatowanie
+            elementów wskazanych przez selektor. Każda deklaracja składa się z przynajmniej jednego zespołu
+            <b>cecha - wartość</b>.
+            <div class="wciecie">
+                Przykład: <b>p { color: red; }</b><br>
+                selektorem jest znacznik p, deklaracja ma postać { color: red }.
+            </div>
+        </div>
+    </li>
+    <li>
+        <h1>Opisz cechy.</h1>
+        <div class="odp">
+            <b>Cecha</b> (inaczej własność albo właściwość, ang. <i>property</i>) określa, jaki atrybut formatowania
+            zmieniamy (np. color).
+            <div class="wciecie">
+                Każda grupa elementów (znaczników np. &lt;body&gt; &lt;p&gt; &lt;b&gt;) ma określony zespół cech CSS,
+                które można jej przypisać.<br>
+                Na przykład: cecha <b>text-align</b> (wyrównanie tekstu) może być przypisana tylko i wyłącznie do
+                elementów blokowych, ponieważ podanie jej dla elementów wyświetlanych w linii nie miałoby sensu.
+            </div>
+        </div>
+    </li>
+    <li>
+        <h1>Opisz wartości.</h1>
+        <div class="odp">
+            <b>Wartość</b> (ang. <i>value</i>) to konkretne ustawienie cechy, np. red.
+            <div class="wciecie">
+                Każda cecha ma ściśle wyszczególnioną listę wartości, które może przyjąć.<br>
+                Na przykład cecha <b>text-align</b> może przyjmować tylko wartości takie jak: left, right, center, justify.
+                Przypisanie do niej np. wartości koloru nie miałoby sensu.<br>
+                Przykład: <b>p b { color: red; background-color: yellow }</b> - selektorem jest zestawienie
+                znaczników p b, deklaracja zawiera dwa zespoły cecha-wartość.
+            </div>
+        </div>
+    </li>
+    <li>
+        <h1>Kiedy stosujemy znak średnika (;), kiedy nie jest konieczny?</h1>
+        <div class="odp">
+            <div class="wciecie">
+                Średnik <b>(;)</b> stosujemy do rozdzielania kolejnych zespołów cecha - wartość w deklaracji
+                (można ich podać dowolną liczbę).<br>
+                <b>Średnik na końcu deklaracji nie jest konieczny.</b>
+            </div>
+        </div>
+    </li>
+</ol>
+</body>
+</html>
+<!-- Pignetto Z10_html -->

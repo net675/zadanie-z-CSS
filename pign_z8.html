@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="utf-8">
+    <title>Pignetto Z8_html</title>
+    <!-- Matias Pignetto 10.12.2026 -->
+    <style>
+        li::marker {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .odp {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .ramka {
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+        .ramka td {
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+<p><b>Temat: Wewnętrzny arkusz stylów.</b></p>
+<ol>
+    <li>
+        <h1>Gdzie jest wstawiany?</h1>
+        <div class="odp">
+            Wewnętrzny arkusz stylów wstawia się zawsze w części nagłówkowej dokumentu
+            (pomiędzy znacznikami &lt;head&gt; a &lt;/head&gt;). Można go zastosować, gdy elementy,
+            które pragniemy poddać formatowaniu, występują wielokrotnie na stronie i wszystkim chcemy
+            nadać takie same atrybuty (inne niż domyślne).
+        </div>
+    </li>
+    <li>
+        <h1>Składnia teoretyczna.</h1>
+        <div class="odp">
+            <table class="ramka">
+                <tr><td>
+<pre>&lt;head&gt;
+        (...)
+        <b>&lt;style type="text/css"&gt;</b>
+                <b>selektor1 { cecha: wartość; cecha2: wartość2... }</b>
+                <b>selektor2 { cecha: wartość; cecha2: wartość2... }</b>
+                (...)
+        <b>&lt;/style&gt;</b>
+        (...)
+&lt;/head&gt;</pre>
+                </td></tr>
+            </table>
+            <p>Pogrubieniem zaznaczono elementy składowe wewnętrznego arkusza stylów.
+            W miejsce kropek (...) można wpisać dalsze polecenia.</p>
+        </div>
+    </li>
+    <li>
+        <h1>Jakie mogą być selektory?</h1>
+        <div class="odp">
+            Selektorem może być praktycznie dowolny znacznik, np. p (akapit), h1 (tytuł), td (komórka tabeli) i inne.
+            To właśnie elementom, które znajdują się w kodzie źródłowym pomiędzy tymi znacznikami,
+            nadajemy atrybuty formatowania opisane w arkuszu.
+        </div>
+    </li>
+    <li>
+        <h1>Jakie mogą być cechy i wartości?</h1>
+        <div class="odp">
+            Jako "cecha" należy wpisać, o jakie konkretnie atrybuty formatowania nam chodzi (np. color, font-size).
+            Jako "wartość" wpisujemy dokładną wartość atrybutu (np. red, 14pt).
+            Jednemu selektorowi możemy nadać kilka atrybutów (cech) - są one wtedy rozdzielone średnikami.
+        </div>
+    </li>
+</ol>
+</body>
+</html>
+<!-- Pignetto Z8_html -->

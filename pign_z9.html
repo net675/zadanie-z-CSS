@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="utf-8">
+    <title>Pignetto Z9_html</title>
+    <!-- Matias Pignetto 10.12.2026 -->
+    <style>
+        ol.pytania > li::marker {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .odp {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .ramka {
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+        .ramka td {
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+<p><b>Temat: Opis stylu zewnętrznego.</b></p>
+<ol class="pytania">
+    <li>
+        <h1>Składnia teoretyczna.</h1>
+        <div class="odp">
+            <table class="ramka">
+                <tr><td>
+<pre>&lt;head&gt;
+        (...)
+        <b>&lt;link rel="Stylesheet" type="text/css" href="style.css" /&gt;</b>
+        (...)
+&lt;/head&gt;</pre>
+                </td></tr>
+            </table>
+            <p>gdzie "style.css" jest zewnętrznym arkuszem stylów. Znaki (...) oznaczają inne polecenia,
+            które zwykle pojawiają się w nagłówku dokumentu, np. deklaracja strony kodowej.</p>
+        </div>
+    </li>
+    <li>
+        <h1>Gdzie wstawiany jest styl zewnętrzny, jaki znacznik jest za to odpowiedzialny oraz ile razy może on występować w dokumencie, jako podłączenie stylu CSS?</h1>
+        <div class="odp">
+            Styl zewnętrzny wstawiamy w treści nagłówkowej dokumentu (pomiędzy znacznikami &lt;head&gt; a &lt;/head&gt;).
+            Odpowiedzialny jest za to znacznik <b>&lt;link&gt;</b>, który może znajdować się tylko i wyłącznie
+            w nagłówku dokumentu (sekcja head). Znacznik ten może występować wielokrotnie - można dołączyć
+            dowolną liczbę zewnętrznych arkuszy stylów, każdy jako osobny element &lt;link rel="Stylesheet" /&gt;.
+        </div>
+    </li>
+    <li>
+        <h1>Jaka jest najprostsza forma wstawiania stylu zewnętrznego?</h1>
+        <div class="odp">
+            Wystarczy wpisać w treści nagłówkowej każdego z dokumentów (pomiędzy &lt;head&gt; a &lt;/head&gt;) linijkę:
+            <table class="ramka">
+                <tr><td>
+<pre>&lt;link rel="Stylesheet" type="text/css" href="style.css" /&gt;</pre>
+                </td></tr>
+            </table>
+        </div>
+    </li>
+    <li>
+        <h1>Ile arkuszy styli może być dołączanych do jednego dokumentu HTML oraz jaka zasada musi być zachowana przy większej ilości dołączanych styli?</h1>
+        <div class="odp">
+            Można dołączyć dowolną liczbę zewnętrznych arkuszy stylów. Zasada: każdy arkusz musi być dołączony
+            jako osobny element &lt;link rel="Stylesheet" /&gt;, a polecenie dołączenia zewnętrznego arkusza powinno
+            znajdować się w dokumencie wcześniej niż wewnętrzny arkusz (odwrotna kolejność złamie zasady kaskadowości).
+        </div>
+    </li>
+    <li>
+        <h1>Co się dzieje w przypadku konfliktów?</h1>
+        <div class="odp">
+            W przypadku konfliktów ważniejsze będą deklaracje z arkusza dołączonego później.
+        </div>
+    </li>
+    <li>
+        <h1>Jak są tworzone i edytowane pliki arkuszy z użyciem edytora tekstowego?</h1>
+        <div class="odp">
+            Zewnętrzny arkusz stylów jest zwykłym plikiem tekstowym. Do jego tworzenia i edytowania wystarczy
+            zwykły edytor tekstu - wpisujemy w nim reguły CSS i zapisujemy plik z rozszerzeniem *.css.
+        </div>
+    </li>
+    <li>
+        <h1>Jak są tworzone i edytowane pliki arkuszy z użyciem specjalnego edytora CSS?</h1>
+        <div class="odp">
+            Można się posłużyć specjalnym edytorem CSS, np. TopStyle Lite (darmowy), BalthisarCascade (darmowy),
+            Cascade DTP (darmowy). Plik również musi mieć rozszerzenie *.css.
+        </div>
+    </li>
+    <li>
+        <h1>Jakie rozszerzenie posiada plik będący zewnętrznym arkuszem styli?</h1>
+        <div class="odp">
+            Plik będący zewnętrznym arkuszem stylów musi mieć rozszerzenie <b>*.css</b>.
+        </div>
+    </li>
+    <li>
+        <h1>Jakie są zalety zewnętrznego arkusza styli?</h1>
+        <div class="odp">
+            <ol>
+                <li>Wszystkie nasze strony w obrębie całego serwisu mogą mieć pewne wspólne cechy.</li>
+                <li>Jeśli w ostatniej chwili zdecydujemy się zmienić np. rodzaj czcionki na wszystkich stronach,
+                    możemy to zrobić, modyfikując jedynie zewnętrzny arkusz stylów, bez konieczności zmiany
+                    każdej strony osobno.</li>
+            </ol>
+        </div>
+    </li>
+    <li>
+        <h1>Uwagi na temat pisania w CSS.</h1>
+        <div class="odp">
+            <ol>
+                <li>Język CSS dopuszcza stosowanie zarówno dużych, jak i małych liter. Poprawnymi nazwami atrybutu
+                    są background, backGROUND oraz BACKground.</li>
+                <li>Wstawienie białych znaków (spacje, tabulacje, znaki nowej linii) w arkuszu CSS nie ma wpływu
+                    na jego działanie.</li>
+                <li>Dlatego możesz ułożyć wpisywane reguły CSS w taki sposób, aby były bardziej czytelne,
+                    np. h1 { font-weight : bold; } możemy zapisać h1{font-weight:bold;}</li>
+                <li>Komentarze w arkuszu stylów pisze się używając znaków: /* (otworzenie komentarza) oraz */
+                    (zamknięcie komentarza), np.: /*to jest komentarz*/. Wszystko pomiędzy tymi znakami
+                    jest ignorowane przez przeglądarkę.</li>
+                <li>Część poleceń stylów CSS nie jest interpretowana przez niektóre przeglądarki internetowe lub
+                    jest obsługiwana odmiennie. Dlatego zawsze należy sprawdzać efekty w praktyce - najlepiej
+                    w kilku najbardziej popularnych przeglądarkach.</li>
+            </ol>
+        </div>
+    </li>
+</ol>
+</body>
+</html>
+<!-- Pignetto Z9_html -->
